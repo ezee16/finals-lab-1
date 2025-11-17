@@ -1,0 +1,62 @@
+/* Basic page setup */
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: lightgray;
+    margin: 0;
+    padding: 0;
+}
+
+/* Top part with your name */
+header {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+/* Menu links */
+nav {
+    background-color: gray;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    padding: 10px 15px;
+}
+
+nav a:hover {
+    background-color: darkgray;
+}
+
+/* Main content */
+main {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 80%;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: lightyellow;
+}
+
+section h2 {
+    color: darkblue;
+}
+
+/* Bottom part */
+footer {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
